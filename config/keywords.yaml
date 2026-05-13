@@ -1,0 +1,16 @@
+# Keyword configuration.
+# Existing keywords run from last_run_date.
+# New keywords with blank last_run_date backfill from 2020-01-01.
+keywords:
+  - keyword: perovskite solar cell
+    enabled: true
+    first_seen_date: 2026-05-13
+    last_run_date:
+  - keyword: perovskite photovoltaics
+    enabled: true
+    first_seen_date: 2026-05-13
+    last_run_date:
+  - keyword: perovskite solar module
+    enabled: true
+    first_seen_date: 2026-05-13
+    last_run_date:

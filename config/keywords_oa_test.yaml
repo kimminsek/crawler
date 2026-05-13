@@ -1,0 +1,19 @@
+# OA-test keyword configuration.
+# This small set is used only when running: python src/main.py --mode oa-test
+keywords:
+  - keyword: perovskite solar cell
+    enabled: true
+    first_seen_date: 2026-05-13
+    last_run_date:
+  - keyword: perovskite photovoltaics
+    enabled: true
+    first_seen_date: 2026-05-13
+    last_run_date:
+  - keyword: perovskite silicon tandem
+    enabled: true
+    first_seen_date: 2026-05-13
+    last_run_date:
+  - keyword: self-assembled monolayer perovskite solar cell
+    enabled: true
+    first_seen_date: 2026-05-13
+    last_run_date:

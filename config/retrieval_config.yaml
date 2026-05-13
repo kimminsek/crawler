@@ -1,0 +1,15 @@
+# Full-text retrieval configuration.
+# Fulltext mode is intended for local PCs or institutional servers only.
+retrieval:
+  local_pdf_dir: data/local_pdfs
+  allow_crossref_tdm_links: true
+  allow_publisher_tdm_apis: false
+  allow_explicit_fulltext_urls: true
+  publisher_api_key_env: PUBLISHER_TDM_API_KEY
+  publisher_api_token_env: PUBLISHER_TDM_API_TOKEN
+  forbidden_methods:
+    - browser_scraping
+    - institutional_login_scraping
+    - cookie_reuse
+    - selenium_login
+    - paywall_bypass
