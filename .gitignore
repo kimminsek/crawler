@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local secrets
+.env
+
+# Generated outputs
+output/
+*.xlsx
+
+# Local full-text files supplied by users
+/data/local_pdfs/*
+!/data/local_pdfs/.gitkeep
+
+# Runtime logs
+logs/
+
+# Generated text datasets
+/data/datasets/*.csv
+
+# Retrieved public OA-test full text
+/data/full_text/*.txt
+!/data/full_text/.gitkeep

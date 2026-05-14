@@ -1,0 +1,2 @@
+Wide-bandgap perovskite/silicon tandem solar cells with improved stability.
+This paper reports mixed-halide wide-bandgap perovskite absorbers for perovskite/silicon tandem solar cells. The devices are characterized by J-V scans, certified power conversion efficiency, EQE measurements, and maximum power point tracking. The work discusses halide segregation, interface passivation, and thermal stability for tandem photovoltaics.

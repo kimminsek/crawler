@@ -1,0 +1,2 @@
+Self-assembled monolayer contacts for efficient perovskite solar cells.
+The study investigates phosphonic acid self-assembled monolayer buried interface engineering in perovskite solar cells. J-V curves show improved power conversion efficiency, open-circuit voltage, short-circuit current, and fill factor. EQE spectra confirm photocurrent. Time-resolved photoluminescence and PLQY show reduced nonradiative recombination. Operational stability is evaluated under maximum power point tracking.

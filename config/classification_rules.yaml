@@ -1,0 +1,195 @@
+topic_categories:
+  Interface/SAM:
+    description: Interface engineering and self-assembled monolayer related papers
+    keywords:
+      - self-assembled monolayer
+      - SAM
+      - buried interface
+      - interface engineering
+      - hole-selective contact
+      - electron-selective contact
+      - phosphonic acid
+
+  Passivation/Defect:
+    description: Defect passivation and nonradiative recombination suppression
+    keywords:
+      - passivation
+      - defect
+      - trap
+      - nonradiative recombination
+      - surface treatment
+      - grain boundary
+
+  Stability/Durability:
+    description: Operational, thermal, moisture, and long-term stability
+    keywords:
+      - stability
+      - durable
+      - durability
+      - degradation
+      - operational stability
+      - thermal stability
+      - damp heat
+      - maximum power point
+      - MPP tracking
+
+  Tandem:
+    description: Perovskite/silicon, all-perovskite, and multi-junction tandem solar cells
+    keywords:
+      - tandem
+      - perovskite/silicon
+      - perovskite silicon
+      - silicon-perovskite
+      - all-perovskite tandem
+      - multi-junction
+
+  Wide-bandgap:
+    description: Wide-bandgap or mixed-halide perovskite solar cells
+    keywords:
+      - wide-bandgap
+      - wide bandgap
+      - mixed-halide
+      - bromide-rich
+      - phase segregation
+      - halide segregation
+
+  Flexible/Stretchable:
+    description: Flexible, stretchable, and mechanically reliable PSCs
+    keywords:
+      - flexible
+      - stretchable
+      - bendable
+      - bending
+      - strain
+      - mechanical reliability
+      - wearable
+
+  Module/Scale-up:
+    description: Large-area devices, modules, and scalable manufacturing
+    keywords:
+      - module
+      - large-area
+      - scalable
+      - scale-up
+      - slot-die
+      - blade coating
+      - roll-to-roll
+      - printing
+
+  Simulation/Modeling:
+    description: Computational or device-physics modeling
+    keywords:
+      - simulation
+      - modeling
+      - model
+      - drift-diffusion
+      - finite element
+      - DFT
+      - molecular dynamics
+
+method_categories:
+  J-V/PCE:
+    description: Photovoltaic current-voltage and efficiency characterization
+    keywords:
+      - J-V
+      - current-voltage
+      - power conversion efficiency
+      - PCE
+      - certified efficiency
+      - open-circuit voltage
+      - short-circuit current
+      - fill factor
+      - VOC
+      - JSC
+      - FF
+
+  EQE:
+    description: External quantum efficiency or spectral response
+    keywords:
+      - EQE
+      - external quantum efficiency
+      - IPCE
+      - incident photon-to-current efficiency
+
+  MPP tracking:
+    description: Maximum power point tracking and operational stability testing
+    keywords:
+      - MPP
+      - maximum power point
+      - maximum-power-point
+      - operational stability
+      - stabilized power output
+
+  TRPL/PLQY/QFLS:
+    description: Photoluminescence-based recombination and quasi-Fermi level analysis
+    keywords:
+      - TRPL
+      - time-resolved photoluminescence
+      - PLQY
+      - photoluminescence quantum yield
+      - QFLS
+      - quasi-Fermi level splitting
+      - steady-state photoluminescence
+
+  XPS/UPS:
+    description: Surface chemical and energy-level analysis
+    keywords:
+      - XPS
+      - UPS
+      - photoelectron spectroscopy
+      - ultraviolet photoelectron spectroscopy
+      - binding energy
+
+  GIWAXS/XRD:
+    description: Crystal structure, orientation, and phase analysis
+    keywords:
+      - GIWAXS
+      - grazing-incidence
+      - XRD
+      - diffraction
+      - crystallinity
+
+  ToF-SIMS:
+    description: Depth profiling and ion distribution analysis
+    keywords:
+      - ToF-SIMS
+      - time-of-flight secondary ion mass
+      - secondary ion mass spectrometry
+
+  AFM/KPFM:
+    description: Surface morphology and potential mapping
+    keywords:
+      - AFM
+      - atomic force microscopy
+      - KPFM
+      - Kelvin probe force microscopy
+
+  SEM/TEM:
+    description: Microscopy for morphology or cross-sectional structure
+    keywords:
+      - SEM
+      - scanning electron microscopy
+      - TEM
+      - transmission electron microscopy
+
+  DFT:
+    description: Density functional theory calculation
+    keywords:
+      - DFT
+      - density functional theory
+      - first-principles
+
+  Molecular dynamics:
+    description: Molecular dynamics or atomistic simulation
+    keywords:
+      - molecular dynamics
+      - MD simulation
+      - atomistic simulation
+
+  Drift-diffusion simulation:
+    description: Device physics simulation
+    keywords:
+      - drift-diffusion
+      - device simulation
+      - numerical simulation
+      - optoelectronic simulation

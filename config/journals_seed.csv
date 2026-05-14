@@ -1,0 +1,7 @@
+journal_name,publisher,issn,oa_test,enabled,notes
+Nature Communications,Nature Portfolio,2041-1723,true,true,OA-test journal
+Science Advances,AAAS,2375-2548,true,true,OA-test journal
+Advanced Science,Wiley,2198-3844,true,true,OA-test journal
+Journal of Materials Chemistry A,Royal Society of Chemistry,2050-7488|2050-7496,false,true,Future metadata-only journal
+ACS Energy Letters,American Chemical Society,2380-8195,false,true,Future metadata-only journal
+Energy & Environmental Science,Royal Society of Chemistry,1754-5692|1754-5706,false,true,Future metadata-only journal

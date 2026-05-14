@@ -1,0 +1,2 @@
+Defect passivation for durable flexible perovskite photovoltaics.
+The research uses defect passivation chemistry to reduce trap-assisted recombination in flexible perovskite solar cells. SEM and AFM characterize morphology, TRPL and steady-state photoluminescence evaluate recombination, and repeated bending tests demonstrate mechanical durability. J-V measurements show enhanced PCE and fill factor.
